@@ -1,0 +1,6 @@
+{
+  "name": "MarketRizz | Digital Marketing Audit",
+  "description": "Paste a public URL to get a verifiable digital marketing audit covering on-page SEO, technical SEO, Core Web Vitals, content, keywords, AI search readiness, and downloadable PDF/CSV reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
